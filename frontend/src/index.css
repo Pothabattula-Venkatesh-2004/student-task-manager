@@ -1,0 +1,144 @@
+/* Global Styles */
+body {
+  font-family: "Arial", sans-serif;
+  background-color: #f0f4f8;
+  margin: 10px;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  color: #4f46e5;
+  font-size: 32px;
+  text-shadow: 2px 1px 1px rgba(0, 0, 0, 0.61);
+
+  /* Multiple shadows */
+}
+
+button {
+  background-color: #4f46e5;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #6366f1;
+  border: none;
+  padding: 15px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.2s;
+}
+
+/* Task Card */
+.task-card {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.4s;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.task-card:hover {
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.568);
+
+  padding: 25px;
+}
+
+.task-card.completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+/* Filter Bar */
+.filter-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filter-bar select {
+  padding: 5px;
+  font-size: 14px;
+  border: #6963da 2px solid;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+.filter-bar select:hover {
+  padding: 7px;
+  font-size: 14px;
+  border: #4f46e5 3px solid;
+  border-radius: 10px;
+  box-shadow: 0 0 5px #4f46e5;
+  font-weight: bold;
+}
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 300px;
+}
+
+form {
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  
+}
+form input{
+  margin: 5px;
+  padding:10px;
+  
+}
+.priority-select{
+  padding:8px;
+  transition: 0.3s;
+  margin: 5px;
+}
+.save-button {
+  margin-top: 10px;
+}
+.close-btn{
+  position: relative;
+  left: 185px;
+  top:130px;
+  padding:8px 80px;
+}
+.close-btn:hover{
+ padding:12px 80px;
+}
